@@ -39,7 +39,8 @@
             app:layout_constraintRight_toRightOf="parent"
             android:layout_height="wrap_content"/>
 
-        这种写法不需要在java中写任何代码就可以实现播放，更多内容，小伙伴们自己去探索吧,需要注意的是，接入这个库，需要接入kotlin依赖，在3.5.0以上（包括3.5.0），同一项目不能出现support和androidX两种依赖方式
+        这种写法不需要在java中写任何代码就可以实现播放，更多内容，小伙伴们自己去探索吧.
+        需要注意的是，接入这个库，需要接入kotlin依赖，在3.5.0以上（包括3.5.0），同一项目不能出现support和androidX两种依赖方式
         
 
        
