@@ -41,6 +41,24 @@
 
         这种写法不需要在java中写任何代码就可以实现播放，更多内容，小伙伴们自己去探索吧.
         需要注意的是，接入这个库，需要接入kotlin依赖，在3.5.0以上（包括3.5.0），同一项目不能出现support和androidX两种依赖方式
+
+## 常见问题
+
+       1. 为什么按照以上流程集成完毕，缺在横竖屏切换的时候，视频没有真正的全屏，只显示半屏?
+       
+       author:在你AndroidManifest.xml中对应的activity里添加以下代码即可解决
+                  android:screenOrientation="portrait"
+                  android:configChanges="screenSize|keyboardHidden|orientation"
+       
+       2. 为什么在横屏时按键返回键，有的手机可以切换成竖屏，有的手机直接返回桌面?
+       author:重写onKeyDown拦截返回键，可以解决此问题
+
+
+       3. 有时候在第二次启动页面的时候，这个库会崩掉？
+
+       author:在对应的activity或者fragment的ondestory方法里面调用 destroyMedially方法即可解决
+        
+
         
 
        
