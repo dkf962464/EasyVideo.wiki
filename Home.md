@@ -1,7 +1,7 @@
 **EasyVideo**初创于2019/10月，基于个人喜爱，所以写了视频播放的库，该库纯原生写的，添加这个库，不需要担心项目与其它第三方冲突问题，该库3.5.0的时候适配了androidX,3.4.0是support包，用的是kotlin语言
 
 ## 使用方法:
-        1. 添加依赖 implementation 'com.github.dkf962464:EasyVideo:4.0.0'以至于更高版本       
+        1. 添加依赖 implementation 'com.github.dkf962464:EasyVideo:4.1.0'以至于更高版本       
         2. 在project的build.gradle里面添加 maven {  url "https://jitpack.io" }
 
 ## 自定义属性:
