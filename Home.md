@@ -9,7 +9,7 @@
         thumb  >  设置seekbar的thumb
         fullScreen > 设置全屏按钮的图标
         exitFullScreen > 设置退出全屏按钮的图标
-        playPauseIcon  > 设置暂停播放图标的drawable
+        playPauseIcon  > 设置暂停播放图标的selecter_drawable 
         startTimeColor > 设置当前播放时间的字体颜色
         endTimeColor > 设置视频总时间的字体颜色
         bottomBackgroundColor > 设置seekbar底部背景颜色
